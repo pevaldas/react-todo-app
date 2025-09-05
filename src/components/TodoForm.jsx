@@ -15,7 +15,6 @@ function TodoForm({ setTodos }) {
     try {
       const savedTodo = await createTodoApi({ text, completed: false });
 
-      // Update state with the newly created todo
       setTodos((prevTodos) => [...prevTodos, savedTodo]);
       setText('');
     } catch (error) {
