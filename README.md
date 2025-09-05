@@ -1,17 +1,16 @@
 # Todo list
 
-1.  Susiziurek kodo formatavima (reiktu code linting pasisetupint, kad ale nepraleistu netvarkingo kodo)
-2.  Pasimokinti per theming tokius visokius kaip spalvas:
+1.  Pasimokinti per theming tokius visokius kaip spalvas:
 
     - https://mui.com/material-ui/customization/theming/
 
-3.  `<h2>Todo App</h2>` panaudot typography:
+2.  `<h2>Todo App</h2>` panaudot typography:
 
     - https://mui.com/material-ui/customization/typography/
 
     beje ar h1 kur nors yra, ar prasideda nuo h2? tada ner gerai.
 
-4.  Visokiem margin/padding geriau prie px nesiristi, jie turi savo scale ir realiatyvius dydzius pvz.: `marginRight: 6px`
+3.  Visokiem margin/padding geriau prie px nesiristi, jie turi savo scale ir realiatyvius dydzius pvz.: `marginRight: 6px`
 
     - https://mui.com/system/getting-started/the-sx-prop/
     - https://mui.com/material-ui/customization/spacing/
@@ -25,7 +24,7 @@
 
     Nes ta sx jie padare tokiam one-off vienkartiniam, neperpanaudojam dalykui
 
-5.  Kad nereiktu prop drill'int, pasikurti TodosContext, kas pakeis kad situ nereiks visur persiuntinet -
+4.  Kad nereiktu prop drill'int, pasikurti TodosContext, kas pakeis kad situ nereiks visur persiuntinet -
 
     ```
     <TodoForm setTodos={setTodos} />
@@ -34,12 +33,12 @@
 
     - https://react.dev/reference/react/createContext
 
-6.  Pasidaryk reusable Modal, kur tuose try catch error galetum juos parodyt vietoj console.error.
+5.  Pasidaryk reusable Modal, kur tuose try catch error galetum juos parodyt vietoj console.error.
     Manau galima irgi dar vieno context reikes, nes reikes state keitaliot kada show kada ne, koks title, message, bet cia jau sito modal context nieko bendro su todos context
 
     - https://mui.com/material-ui/react-modal/#basic-modal
 
-7.  Vietoj pavieniu ir tiesioginiu fetch, pasijunk ReactQuery (ziuriu dabar dar vadina TanStack Query):
+6.  Vietoj pavieniu ir tiesioginiu fetch, pasijunk ReactQuery (ziuriu dabar dar vadina TanStack Query):
 
     - https://tanstack.com/query/latest (tik kad man pagriuves ju website dabar..)
     - https://refine.dev/blog/react-query-guide

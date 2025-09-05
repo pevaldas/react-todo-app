@@ -20,7 +20,9 @@ function ToggleComplete({ todo, setTodos }) {
 
   return (
     <IconButton onClick={toggleComplete} size='small'>
-      <PlaylistAddCheckTwoToneIcon color={todo.completed ? 'success' : 'secondary'} />
+      <PlaylistAddCheckTwoToneIcon
+        color={todo.completed ? 'success' : 'secondary'}
+      />
     </IconButton>
   );
 }

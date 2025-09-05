@@ -12,7 +12,7 @@ function App() {
     async function fetchAndSetTodos() {
       try {
         const todosFromApi = await loadTodos();
-        setTodos(todosFromApi); // Update state with API data
+        setTodos(todosFromApi);
       } catch (error) {
         console.error('Failed to load todos:', error);
       }

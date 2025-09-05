@@ -27,7 +27,9 @@ function TodoItem({ todo, setTodos }) {
   };
 
   const handleBlurOrEnter = async (e) => {
-    const isDeleting = deleteButtonRef.current && deleteButtonRef.current.contains(e.relatedTarget);
+    const isDeleting =
+      deleteButtonRef.current &&
+      deleteButtonRef.current.contains(e.relatedTarget);
 
     if (e.type === 'blur' && isDeleting) return;
 
@@ -63,7 +65,13 @@ function TodoItem({ todo, setTodos }) {
   };
 
   return (
-    <Box sx={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between' }}>
+    <Box
+      sx={{
+        display: 'flex',
+        alignItems: 'center',
+        justifyContent: 'space-between',
+      }}
+    >
       <ToggleComplete todo={todo} setTodos={setTodos} />
 
       {isEditing ? (
@@ -92,7 +100,11 @@ function TodoItem({ todo, setTodos }) {
       )}
 
       <Box sx={{ marginLeft: '1' }}>
-        <TodoDelete deleteTodo={deleteTodo} todoId={todo.id} ref={deleteButtonRef} />
+        <TodoDelete
+          deleteTodo={deleteTodo}
+          todoId={todo.id}
+          ref={deleteButtonRef}
+        />
       </Box>
     </Box>
   );
