@@ -7,10 +7,9 @@ import { Box, Typography } from '@mui/material';
 
 function TodoItem({ todo, setTodos }) {
   const [isEditing, setIsEditing] = useState(false);
-  const [editedText, setEditedText] = useState(todo.text);
-  const deleteButtonRef = useRef(null); // useRef to reference the delete button
+  const [editedText, setEditedText] = useState(todo.title);
+  const deleteButtonRef = useRef(null);
 
-  // Move the deleteTodo function and others to the top
   const deleteTodo = async () => {
     setIsEditing(false);
 
@@ -36,13 +35,13 @@ function TodoItem({ todo, setTodos }) {
     if (e.type === 'blur' || e.key === 'Enter') {
       const trimmedText = editedText.trim();
       if (!trimmedText) {
-        setEditedText(todo.text);
+        setEditedText(todo.title);
         setIsEditing(false);
         return;
       }
 
       try {
-        const hasTextChanged = trimmedText !== todo.text;
+        const hasTextChanged = trimmedText !== todo.title;
         const newCompletedStatus = hasTextChanged ? false : todo.completed;
 
         const updatedTodo = {
@@ -95,7 +94,7 @@ function TodoItem({ todo, setTodos }) {
             color: todo.completed ? 'gray' : 'inherit',
           }}
         >
-          {todo.text}
+          {todo.title}
         </Typography>
       )}
 
